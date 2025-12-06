@@ -1,0 +1,21 @@
+{
+    "schema_version": 2,
+    "name": "QuickParticlesPrivate",
+    "repository": "qtdeclarative",
+    "version": "6.10.1",
+    "internal": true,
+    "platforms": [
+        {
+            "name": "Windows",
+            "version": "10.0.22631",
+            "compiler_id": "MSVC",
+            "compiler_version": "19.44.35211.0",
+            "targets": [
+                {
+                    "architecture": "arm64",
+                    "abi": "arm64-little_endian-lp64"
+                }
+            ]
+        }
+    ]
+}
