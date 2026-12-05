@@ -1,0 +1,228 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: qtdoc-6.12.1
+DocumentNamespace: https://qt.io/spdxdocs/qtdoc-6.12.1-host-windows-arm64-target-windows-msvc-arm64-6ae646c9-8071-58fd-8713-d721b9fc4775
+Creator: Organization: TheQtCompany
+Creator: Tool: Qt Build System
+CreatorComment: <text>This SPDX document was created from CMake 4.3.2, using the qt
+build system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake</text>
+Created: 2026-11-17T23:03:34Z
+ExternalDocumentRef: DocumentRef-qtbase-2b9093a640df https://qt.io/spdxdocs/qtbase-5af1a37e+HEAD-host-windows-arm64-target-windows-msvc-arm64-7069e6b2-2d55-51d6-b000-1d3f240e4e0e SHA1: cf31803f1a6323cc1b48d85bf3b946a9d532c9dc
+ExternalDocumentRef: DocumentRef-qtdeclarative-e379df9d48bd https://qt.io/spdxdocs/qtdeclarative-c0200bd5+HEAD-host-windows-arm64-target-windows-msvc-arm64-c6b62df7-2682-5cfe-9b6c-08bf5bb5a5a9 SHA1: 9959d9c2fbfcff666c74455f078b445743d04019
+ExternalDocumentRef: DocumentRef-qttasktree-7aaf1d772116 https://qt.io/spdxdocs/qttasktree-5824b8e+HEAD-host-windows-arm64-target-windows-msvc-arm64-eb1d4162-d81f-5345-9e3b-dc8e12e7cbcb SHA1: 5d2fda245f9942a2c04406a796fb45a5658ad050
+
+PackageName: qtdoc
+SPDXID: SPDXRef-Package-qtdoc-38c56f7f495b
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtdoc:6.12.1:*:*:*:*:*:*:*
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtdoc@6.12.1
+PackageVersion: 6.12.1
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtdoc@6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageDownloadLocation: git://code.qt.io/qt/qtdoc.git
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: Copyright (C) The Qt Company Ltd. and other contributors.
+PackageHomePage: https://qt.io
+PackageComment: <text>Built by CMake 4.3.2 with RelWithDebInfo;Debug configuration for Windows (ARM64)
+qtdoc was configured with:
+    qt-configure-module <sources>/qtdoc -- -DFEATURE_clangcpp=OFF -DFFMPEG_DIR=C:\FFmpeg-n9.0.2\build\msvc-arm64\installed -DQT_DEPLOY_FFMPEG=TRUE -DQT_INSTALL_CONFIG_INFO_FILES=ON -DQT_GENERATE_SBOM=ON -DQT_GENERATE_SOURCE_SBOM=ON -DQT_SBOM_VERIFY_SPDX_V2=ON -DQT_SBOM_REQUIRE_GENERATE_SPDX_V2_JSON=ON -DQT_SBOM_REQUIRE_VERIFY_SPDX_V2=ON -DQT_SBOM_VERIFY_CYDX_V1_6=ON -DQT_SBOM_REQUIRE_GENERATE_CYDX_V1_6=ON -DQT_SBOM_REQUIRE_VERIFY_CYDX_V1_6=ON -DQT_SBOM_PYTHON_INTERP=C:\Python311_64\python.exe -DQT_SBOM_PYTHON_APPS_PATH=C:\Python311_64\Scripts -DQT_LINT_SOURCE_SBOM=ON -DQT_INTERNAL_SBOM_DEFAULT_CHECKS=ON -DQT_INTERNAL_SBOM_AUDIT=ON -DQT_INTERNAL_SBOM_AUDIT_NO_ERROR=ON -DQT_BUILD_TESTS=OFF -DCMAKE_AUTOGEN_VERBOSE=ON -DCMAKE_MESSAGE_LOG_LEVEL=STATUS -DCMAKE_C_COMPILER_LAUNCHER=sccache -DCMAKE_CXX_COMPILER_LAUNCHER=sccache -DBUILD_WITH_PCH=OFF
+</text>
+FilesAnalyzed: false
+BuiltDate: 2026-11-17T23:03:34Z
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-Package-qtdoc-38c56f7f495b
+Relationship: SPDXRef-Package-qtdoc-system-build-tool-CMake-38c56f7f495b BUILD_DEPENDENCY_OF SPDXRef-Package-qtdoc-38c56f7f495b
+RelationshipComment: <text>SPDXRef-Package-qtdoc-38c56f7f495b is built using CMake version 4.3.2</text>
+Relationship: SPDXRef-Package-qtdoc-system-build-tool-CMake-generator-Ninja-Multi-Config-38c56f7f495b BUILD_DEPENDENCY_OF SPDXRef-Package-qtdoc-38c56f7f495b
+RelationshipComment: <text>SPDXRef-Package-qtdoc-38c56f7f495b is built using generator CMAKE_GENERATOR: 'Ninja Multi-Config' and CMAKE_MAKE_PROGRAM: 'ninja.exe' version '1.12.0'</text>
+Relationship: SPDXRef-Package-qtdoc-system-build-tool-Compiler-MSVC-38c56f7f495b BUILD_DEPENDENCY_OF SPDXRef-Package-qtdoc-38c56f7f495b
+RelationshipComment: <text>SPDXRef-Package-qtdoc-38c56f7f495b is built by compiler: 'MSVC' version: '19.44.35211.0' frontend variant: 'MSVC'</text>
+Relationship: SPDXRef-Package-qtdoc-system-build-tool-Linker-MSVC-38c56f7f495b BUILD_DEPENDENCY_OF SPDXRef-Package-qtdoc-38c56f7f495b
+RelationshipComment: <text>SPDXRef-Package-qtdoc-38c56f7f495b is built by linker 'MSVC' version '14.44.35211.0' frontend variant: 'MSVC'</text>
+
+PackageName: QmlAssetDownloaderPrivate
+SPDXID: SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b
+PackageDownloadLocation: git://code.qt.io/qt/qtdoc.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtdoc?library_name=QmlAssetDownloaderPrivate#src/assetdownloader
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtdoc-QmlAssetDownloaderPrivate?vcs_url=https://code.qt.io/qt/qtdoc.git&library_name=QmlAssetDownloaderPrivate#src/assetdownloader
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: QmlAssetDownloaderPrivate
+CMake exported target name: Qt6::QmlAssetDownloader
+Contained in CMake package: Qt6QmlAssetDownloaderPrivate
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtdoc:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: 3fe9fadf062baeee07def373f4b533ad293fdc97
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtdoc-38c56f7f495b CONTAINS SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b
+Relationship: SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b DEPENDS_ON DocumentRef-qtbase-2b9093a640df:SPDXRef-Package-qtbase-qt-module-Core-2b9093a640df
+Relationship: SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b DEPENDS_ON DocumentRef-qtbase-2b9093a640df:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-2b9093a640df
+Relationship: SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b DEPENDS_ON DocumentRef-qtbase-2b9093a640df:SPDXRef-Package-qtbase-qt-module-Concurrent-2b9093a640df
+Relationship: SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b DEPENDS_ON DocumentRef-qtbase-2b9093a640df:SPDXRef-Package-qtbase-qt-module-Network-2b9093a640df
+Relationship: SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b DEPENDS_ON DocumentRef-qtdeclarative-e379df9d48bd:SPDXRef-Package-qtdeclarative-qt-module-Qml-e379df9d48bd
+Relationship: SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b DEPENDS_ON DocumentRef-qttasktree-7aaf1d772116:SPDXRef-Package-qttasktree-qt-module-TaskTree-7aaf1d772116
+
+FileName: ./lib/Qt6QmlAssetDownloader.lib
+SPDXID: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b
+FileType: BINARY
+FileChecksum: SHA1: 9c905602cf613e22bedff838698cd63ad4638d3b
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b CONTAINS SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtdoc/src/assetdownloader/assetdownloader.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtdoc/src/assetdownloader/assetdownloader.h
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtdoc/src/assetdownloader/qqmlassetdownloader_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtdoc/src/assetdownloader/qqmlassetdownloader.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtdoc/src/assetdownloader/qmlassetdownloaderprivate_qmltyperegistrations.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtdoc/src/assetdownloader/.qt/rcc/qrc_qmake_Qt_labs_assetdownloader.cpp
+
+FileName: ./lib/Qt6QmlAssetDownloaderd.lib
+SPDXID: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b
+FileType: BINARY
+FileChecksum: SHA1: 4cd36c20da8c095b03b66bf4cbd60bf1bad9b301
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b CONTAINS SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtdoc/src/assetdownloader/assetdownloader.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtdoc/src/assetdownloader/assetdownloader.h
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtdoc/src/assetdownloader/qqmlassetdownloader_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtdoc/src/assetdownloader/qqmlassetdownloader.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtdoc/src/assetdownloader/qmlassetdownloaderprivate_qmltyperegistrations.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtdoc/src/assetdownloader/.qt/rcc/qrc_qmake_Qt_labs_assetdownloader.cpp
+
+PackageName: QmlAssetDownloaderPrivateplugin
+SPDXID: SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b
+PackageDownloadLocation: git://code.qt.io/qt/qtdoc.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtdoc?library_name=QmlAssetDownloaderPrivateplugin#src/assetdownloader
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtdoc-QmlAssetDownloaderPrivateplugin?vcs_url=https://code.qt.io/qt/qtdoc.git&library_name=QmlAssetDownloaderPrivateplugin#src/assetdownloader
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: QmlAssetDownloaderPrivateplugin
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtdoc:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: bf0b058bf40b22417a2ac589f021c7acfb5324c9
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtdoc-38c56f7f495b CONTAINS SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b
+Relationship: SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b DEPENDS_ON DocumentRef-qtbase-2b9093a640df:SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal-2b9093a640df
+Relationship: SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b DEPENDS_ON DocumentRef-qtdeclarative-e379df9d48bd:SPDXRef-Package-qtdeclarative-qt-module-Qml-e379df9d48bd
+Relationship: SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b DEPENDS_ON SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b
+
+FileName: ./qml/Qt/labs/assetdownloader/qmlassetdownloaderprivateplugin.lib
+SPDXID: SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-RelWithDebInfo-38c56f7f495b
+FileType: BINARY
+FileChecksum: SHA1: b30558dcc2778459c23c065cf884bab11215c788
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b CONTAINS SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-RelWithDebInfo-38c56f7f495b
+Relationship: SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-RelWithDebInfo-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtdoc/src/assetdownloader/QmlAssetDownloaderPrivateplugin_Qt_labs_assetdownloaderPlugin.cpp
+
+FileName: ./qml/Qt/labs/assetdownloader/qmlassetdownloaderprivateplugind.lib
+SPDXID: SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-Debug-38c56f7f495b
+FileType: BINARY
+FileChecksum: SHA1: e4a98510e22072f33c5e2245a6d1be22e104a1be
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b CONTAINS SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-Debug-38c56f7f495b
+Relationship: SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-Debug-38c56f7f495b GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtdoc/src/assetdownloader/QmlAssetDownloaderPrivateplugin_Qt_labs_assetdownloaderPlugin.cpp
+
+PackageName: CMake
+SPDXID: SPDXRef-Package-qtdoc-system-build-tool-CMake-38c56f7f495b
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 4.3.2
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtdocSbomBuildToolCMake
+</text>
+FilesAnalyzed: false
+
+
+PackageName: CMake generator Ninja Multi-Config
+SPDXID: SPDXRef-Package-qtdoc-system-build-tool-CMake-generator-Ninja-Multi-Config-38c56f7f495b
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 1.12.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtdocSbomBuildToolCMakeGenerator
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Compiler MSVC
+SPDXID: SPDXRef-Package-qtdoc-system-build-tool-Compiler-MSVC-38c56f7f495b
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 19.44.35211.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageSummary: <text>The compiler as identified by CMake, running on 'Windows' (ARM64)</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtdocSbomBuildToolCompiler
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Linker MSVC
+SPDXID: SPDXRef-Package-qtdoc-system-build-tool-Linker-MSVC-38c56f7f495b
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 14.44.35211.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtdocSbomBuildToolLinker
+</text>
+FilesAnalyzed: false
+
+
+LicenseID: LicenseRef-Qt-Commercial
+ExtractedText: <text>Licensees holding valid commercial Qt licenses may use this software in
+accordance with the terms contained in a written agreement between
+you and The Qt Company. Alternatively, the terms and conditions that were
+accepted by the licensee when buying and/or downloading the
+software do apply.
+
+For the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.
+For further information use the contact form at https://www.qt.io/contact-us.
+</text>

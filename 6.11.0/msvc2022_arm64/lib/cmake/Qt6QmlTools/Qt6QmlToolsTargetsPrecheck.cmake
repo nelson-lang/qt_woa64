@@ -1,5 +1,0 @@
-_qt_internal_should_include_targets(
-    TARGETS qmlaotstats_native;qmlcachegen_native;qmldom_native;qmllint_native;qmltc_native;qmltyperegistrar_native;qmljsrootgen_native;qmlformat_native;qmlcontextpropertydump_native;qmlimportscanner_native;qmlprofiler_native;qmltime_native;qmlplugindump_native;qmltestrunner_native
-    NAMESPACE Qt6::
-    OUT_VAR_SHOULD_SKIP __qt_QmlTools_skip_include_targets_file
-)

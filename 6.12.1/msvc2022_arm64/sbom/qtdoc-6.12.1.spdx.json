@@ -1,0 +1,488 @@
+{
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "creationInfo": {
+        "created": "2026-11-17T23:03:34Z",
+        "creators": [
+            "Organization: TheQtCompany",
+            "Tool: Qt Build System"
+        ],
+        "comment": "This SPDX document was created from CMake 4.3.2, using the qt\nbuild system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake"
+    },
+    "dataLicense": "CC0-1.0",
+    "externalDocumentRefs": [
+        {
+            "externalDocumentId": "DocumentRef-qtbase-2b9093a640df",
+            "spdxDocument": "https://qt.io/spdxdocs/qtbase-5af1a37e+HEAD-host-windows-arm64-target-windows-msvc-arm64-7069e6b2-2d55-51d6-b000-1d3f240e4e0e",
+            "checksum": {
+                "algorithm": "SHA1",
+                "checksumValue": "cf31803f1a6323cc1b48d85bf3b946a9d532c9dc"
+            }
+        },
+        {
+            "externalDocumentId": "DocumentRef-qtdeclarative-e379df9d48bd",
+            "spdxDocument": "https://qt.io/spdxdocs/qtdeclarative-c0200bd5+HEAD-host-windows-arm64-target-windows-msvc-arm64-c6b62df7-2682-5cfe-9b6c-08bf5bb5a5a9",
+            "checksum": {
+                "algorithm": "SHA1",
+                "checksumValue": "9959d9c2fbfcff666c74455f078b445743d04019"
+            }
+        },
+        {
+            "externalDocumentId": "DocumentRef-qttasktree-7aaf1d772116",
+            "spdxDocument": "https://qt.io/spdxdocs/qttasktree-5824b8e+HEAD-host-windows-arm64-target-windows-msvc-arm64-eb1d4162-d81f-5345-9e3b-dc8e12e7cbcb",
+            "checksum": {
+                "algorithm": "SHA1",
+                "checksumValue": "5d2fda245f9942a2c04406a796fb45a5658ad050"
+            }
+        }
+    ],
+    "hasExtractedLicensingInfos": [
+        {
+            "extractedText": "Licensees holding valid commercial Qt licenses may use this software in\naccordance with the terms contained in a written agreement between\nyou and The Qt Company. Alternatively, the terms and conditions that were\naccepted by the licensee when buying and/or downloading the\nsoftware do apply.\n\nFor the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.\nFor further information use the contact form at https://www.qt.io/contact-us.\n",
+            "licenseId": "LicenseRef-Qt-Commercial"
+        }
+    ],
+    "name": "qtdoc-6.12.1",
+    "spdxVersion": "SPDX-2.3",
+    "documentNamespace": "https://qt.io/spdxdocs/qtdoc-6.12.1-host-windows-arm64-target-windows-msvc-arm64-6ae646c9-8071-58fd-8713-d721b9fc4775",
+    "packages": [
+        {
+            "SPDXID": "SPDXRef-Package-qtdoc-38c56f7f495b",
+            "builtDate": "2026-11-17T23:03:34Z",
+            "comment": "Built by CMake 4.3.2 with RelWithDebInfo;Debug configuration for Windows (ARM64)\nqtdoc was configured with:\n    qt-configure-module <sources>/qtdoc -- -DFEATURE_clangcpp=OFF -DFFMPEG_DIR=C:\\FFmpeg-n9.0.2\\build\\msvc-arm64\\installed -DQT_DEPLOY_FFMPEG=TRUE -DQT_INSTALL_CONFIG_INFO_FILES=ON -DQT_GENERATE_SBOM=ON -DQT_GENERATE_SOURCE_SBOM=ON -DQT_SBOM_VERIFY_SPDX_V2=ON -DQT_SBOM_REQUIRE_GENERATE_SPDX_V2_JSON=ON -DQT_SBOM_REQUIRE_VERIFY_SPDX_V2=ON -DQT_SBOM_VERIFY_CYDX_V1_6=ON -DQT_SBOM_REQUIRE_GENERATE_CYDX_V1_6=ON -DQT_SBOM_REQUIRE_VERIFY_CYDX_V1_6=ON -DQT_SBOM_PYTHON_INTERP=C:\\Python311_64\\python.exe -DQT_SBOM_PYTHON_APPS_PATH=C:\\Python311_64\\Scripts -DQT_LINT_SOURCE_SBOM=ON -DQT_INTERNAL_SBOM_DEFAULT_CHECKS=ON -DQT_INTERNAL_SBOM_AUDIT=ON -DQT_INTERNAL_SBOM_AUDIT_NO_ERROR=ON -DQT_BUILD_TESTS=OFF -DCMAKE_AUTOGEN_VERBOSE=ON -DCMAKE_MESSAGE_LOG_LEVEL=STATUS -DCMAKE_C_COMPILER_LAUNCHER=sccache -DCMAKE_CXX_COMPILER_LAUNCHER=sccache -DBUILD_WITH_PCH=OFF\n",
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "downloadLocation": "git://code.qt.io/qt/qtdoc.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qtdoc:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/TheQtCompany/qtdoc@6.12.1",
+                    "referenceType": "purl"
+                }
+            ],
+            "filesAnalyzed": false,
+            "homepage": "https://qt.io",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "qtdoc",
+            "supplier": "Organization: TheQtCompany",
+            "versionInfo": "6.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "comment": "\nCMake target name: QmlAssetDownloaderPrivate\nCMake exported target name: Qt6::QmlAssetDownloader\nContained in CMake package: Qt6QmlAssetDownloaderPrivate\n",
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "downloadLocation": "git://code.qt.io/qt/qtdoc.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/qt/qtdoc?library_name=QmlAssetDownloaderPrivate#src/assetdownloader",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/TheQtCompany/qtdoc-QmlAssetDownloaderPrivate?vcs_url=https://code.qt.io/qt/qtdoc.git&library_name=QmlAssetDownloaderPrivate#src/assetdownloader",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qtdoc:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "name": "QmlAssetDownloaderPrivate",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "3fe9fadf062baeee07def373f4b533ad293fdc97"
+            },
+            "primaryPackagePurpose": "LIBRARY",
+            "supplier": "Organization: TheQtCompany",
+            "versionInfo": "6.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b",
+            "comment": "\nCMake target name: QmlAssetDownloaderPrivateplugin\n",
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "downloadLocation": "git://code.qt.io/qt/qtdoc.git",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:github/qt/qtdoc?library_name=QmlAssetDownloaderPrivateplugin#src/assetdownloader",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "PACKAGE_MANAGER",
+                    "referenceLocator": "pkg:generic/TheQtCompany/qtdoc-QmlAssetDownloaderPrivateplugin?vcs_url=https://code.qt.io/qt/qtdoc.git&library_name=QmlAssetDownloaderPrivateplugin#src/assetdownloader",
+                    "referenceType": "purl"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceLocator": "cpe:2.3:a:qt:qtdoc:6.12.1:*:*:*:*:*:*:*",
+                    "referenceType": "cpe23Type"
+                }
+            ],
+            "filesAnalyzed": true,
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseDeclared": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "name": "QmlAssetDownloaderPrivateplugin",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "bf0b058bf40b22417a2ac589f021c7acfb5324c9"
+            },
+            "primaryPackagePurpose": "LIBRARY",
+            "supplier": "Organization: TheQtCompany",
+            "versionInfo": "6.12.1"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtdoc-system-build-tool-CMake-38c56f7f495b",
+            "comment": "\nCMake target name: qtdocSbomBuildToolCMake\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "CMake",
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "4.3.2"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtdoc-system-build-tool-CMake-generator-Ninja-Multi-Config-38c56f7f495b",
+            "comment": "\nCMake target name: qtdocSbomBuildToolCMakeGenerator\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "CMake generator Ninja Multi-Config",
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "1.12.0"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtdoc-system-build-tool-Compiler-MSVC-38c56f7f495b",
+            "comment": "\nCMake target name: qtdocSbomBuildToolCompiler\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "Compiler MSVC",
+            "primaryPackagePurpose": "OTHER",
+            "summary": "The compiler as identified by CMake, running on 'Windows' (ARM64)",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "19.44.35211.0"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-qtdoc-system-build-tool-Linker-MSVC-38c56f7f495b",
+            "comment": "\nCMake target name: qtdocSbomBuildToolLinker\n",
+            "copyrightText": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "name": "Linker MSVC",
+            "primaryPackagePurpose": "OTHER",
+            "supplier": "Person: Anonymous",
+            "versionInfo": "14.44.35211.0"
+        }
+    ],
+    "files": [
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "9c905602cf613e22bedff838698cd63ad4638d3b"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/Qt6QmlAssetDownloader.lib",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "4cd36c20da8c095b03b66bf4cbd60bf1bad9b301"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./lib/Qt6QmlAssetDownloaderd.lib",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-RelWithDebInfo-38c56f7f495b",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "b30558dcc2778459c23c065cf884bab11215c788"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./qml/Qt/labs/assetdownloader/qmlassetdownloaderprivateplugin.lib",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-Debug-38c56f7f495b",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "e4a98510e22072f33c5e2245a6d1be22e104a1be"
+                }
+            ],
+            "copyrightText": "Copyright (C) The Qt Company Ltd. and other contributors.",
+            "fileName": "./qml/Qt/labs/assetdownloader/qmlassetdownloaderprivateplugind.lib",
+            "fileTypes": [
+                "BINARY"
+            ],
+            "licenseConcluded": "LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-DOCUMENT",
+            "relatedSpdxElement": "SPDXRef-Package-qtdoc-38c56f7f495b",
+            "relationshipType": "DESCRIBES"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-system-build-tool-CMake-38c56f7f495b",
+            "comment": "SPDXRef-Package-qtdoc-38c56f7f495b is built using CMake version 4.3.2",
+            "relatedSpdxElement": "SPDXRef-Package-qtdoc-38c56f7f495b",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-system-build-tool-CMake-generator-Ninja-Multi-Config-38c56f7f495b",
+            "comment": "SPDXRef-Package-qtdoc-38c56f7f495b is built using generator CMAKE_GENERATOR: 'Ninja Multi-Config' and CMAKE_MAKE_PROGRAM: 'ninja.exe' version '1.12.0'",
+            "relatedSpdxElement": "SPDXRef-Package-qtdoc-38c56f7f495b",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-system-build-tool-Compiler-MSVC-38c56f7f495b",
+            "comment": "SPDXRef-Package-qtdoc-38c56f7f495b is built by compiler: 'MSVC' version: '19.44.35211.0' frontend variant: 'MSVC'",
+            "relatedSpdxElement": "SPDXRef-Package-qtdoc-38c56f7f495b",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-system-build-tool-Linker-MSVC-38c56f7f495b",
+            "comment": "SPDXRef-Package-qtdoc-38c56f7f495b is built by linker 'MSVC' version '14.44.35211.0' frontend variant: 'MSVC'",
+            "relatedSpdxElement": "SPDXRef-Package-qtdoc-38c56f7f495b",
+            "relationshipType": "BUILD_DEPENDENCY_OF"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-38c56f7f495b",
+            "relatedSpdxElement": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relatedSpdxElement": "DocumentRef-qtbase-2b9093a640df:SPDXRef-Package-qtbase-qt-module-Core-2b9093a640df",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relatedSpdxElement": "DocumentRef-qtbase-2b9093a640df:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-2b9093a640df",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relatedSpdxElement": "DocumentRef-qtbase-2b9093a640df:SPDXRef-Package-qtbase-qt-module-Concurrent-2b9093a640df",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relatedSpdxElement": "DocumentRef-qtbase-2b9093a640df:SPDXRef-Package-qtbase-qt-module-Network-2b9093a640df",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relatedSpdxElement": "DocumentRef-qtdeclarative-e379df9d48bd:SPDXRef-Package-qtdeclarative-qt-module-Qml-e379df9d48bd",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relatedSpdxElement": "DocumentRef-qttasktree-7aaf1d772116:SPDXRef-Package-qttasktree-qt-module-TaskTree-7aaf1d772116",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b",
+            "comment": "/src_dir/qtdoc/src/assetdownloader/assetdownloader.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b",
+            "comment": "/src_dir/qtdoc/src/assetdownloader/assetdownloader.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b",
+            "comment": "/src_dir/qtdoc/src/assetdownloader/qqmlassetdownloader_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b",
+            "comment": "/src_dir/qtdoc/src/assetdownloader/qqmlassetdownloader.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b",
+            "comment": "/build_dir/qtdoc/src/assetdownloader/qmlassetdownloaderprivate_qmltyperegistrations.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-RelWithDebInfo-38c56f7f495b",
+            "comment": "/build_dir/qtdoc/src/assetdownloader/.qt/rcc/qrc_qmake_Qt_labs_assetdownloader.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b",
+            "comment": "/src_dir/qtdoc/src/assetdownloader/assetdownloader.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b",
+            "comment": "/src_dir/qtdoc/src/assetdownloader/assetdownloader.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b",
+            "comment": "/src_dir/qtdoc/src/assetdownloader/qqmlassetdownloader_p.h",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b",
+            "comment": "/src_dir/qtdoc/src/assetdownloader/qqmlassetdownloader.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b",
+            "comment": "/build_dir/qtdoc/src/assetdownloader/qmlassetdownloaderprivate_qmltyperegistrations.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-module-QmlAssetDownloaderPrivate-Debug-38c56f7f495b",
+            "comment": "/build_dir/qtdoc/src/assetdownloader/.qt/rcc/qrc_qmake_Qt_labs_assetdownloader.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-38c56f7f495b",
+            "relatedSpdxElement": "SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b",
+            "relatedSpdxElement": "DocumentRef-qtbase-2b9093a640df:SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal-2b9093a640df",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b",
+            "relatedSpdxElement": "DocumentRef-qtdeclarative-e379df9d48bd:SPDXRef-Package-qtdeclarative-qt-module-Qml-e379df9d48bd",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b",
+            "relatedSpdxElement": "SPDXRef-Package-qtdoc-qt-module-QmlAssetDownloaderPrivate-38c56f7f495b",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-RelWithDebInfo-38c56f7f495b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-RelWithDebInfo-38c56f7f495b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-RelWithDebInfo-38c56f7f495b",
+            "comment": "/build_dir/qtdoc/src/assetdownloader/QmlAssetDownloaderPrivateplugin_Qt_labs_assetdownloaderPlugin.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-Debug-38c56f7f495b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-qtdoc-qt-plugin-QmlAssetDownloaderPrivateplugin-38c56f7f495b",
+            "relatedSpdxElement": "SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-Debug-38c56f7f495b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PackagedFile-qt-plugin-QmlAssetDownloaderPrivateplugin-Debug-38c56f7f495b",
+            "comment": "/build_dir/qtdoc/src/assetdownloader/QmlAssetDownloaderPrivateplugin_Qt_labs_assetdownloaderPlugin.cpp",
+            "relatedSpdxElement": "NOASSERTION",
+            "relationshipType": "GENERATED_FROM"
+        }
+    ]
+}
